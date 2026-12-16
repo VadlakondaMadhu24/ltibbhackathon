@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: mysqldb
-        image: madhudevops2420/blood-app:dbimage
+        image: madhudevops2420/blood-app:appimage
         ports:
         - containerPort: 80
         env:
